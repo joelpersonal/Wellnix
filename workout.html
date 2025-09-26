@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Wellnix | Workouts</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #f3e5f5, #e1bee7);
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      padding: 20px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: bold;
+      color: #6a1b9a;
+    }
+
+    nav a {
+      margin-left: 20px;
+      color: #6a1b9a;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 32px;
+      color: #6a1b9a;
+      margin: 40px 0 20px;
+    }
+
+    .workout-section {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      padding: 20px;
+    }
+
+    .card {
+      background: #ffffffdd;
+      border-radius: 16px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+      overflow: hidden;
+      max-width: 320px;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .card-content h3 {
+      color: #6a1b9a;
+      margin-bottom: 10px;
+    }
+
+    .card-content p {
+      font-size: 14px;
+      color: #444;
+      line-height: 1.5;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #6a1b9a;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 8px;
+      margin-top: 15px;
+      text-decoration: none;
+    }
+
+    /* Video Section */
+    .video-section {
+      margin: 60px auto;
+      text-align: center;
+      padding: 0 20px;
+    }
+
+    .video-section iframe {
+      width: 90%;
+      max-width: 720px;
+      height: 400px;
+      border: none;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    @media (max-width: 768px) {
+      .card {
+        max-width: 90%;
+      }
+
+      .video-section iframe {
+        height: 250px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">Wellnix</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Workouts</a>
+      <a href="#">Nutrition</a>
+      <a href="#">Products</a>
+    </nav>
+  </header>
+  <h2 class="section-title">Featured Workout Plans</h2>
+  <div class="workout-section">
+    <div class="card">
+      <img src="https://images.pexels.com/photos/2261477/pexels-photo-2261477.jpeg" alt="Men's Workout">
+      <div class="card-content">
+        <h3>Men's Muscle Building</h3>
+        <p>Gain strength and muscle mass with expert plans using resistance, hypertrophy, and compound training strategies. </p>
+        <a href="#" class="btn">View Plan</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.pexels.com/photos/4662438/pexels-photo-4662438.jpeg" alt="Women's Workout">
+      <div class="card-content">
+        <h3>Women's Body Sculpting</h3>
+        <p>Focused workouts for glutes, core, and total-body toning. Build lean muscle and boost endurance with Wellnix's top trainers.</p>
+        <a href="#" class="btn">View Plan</a>
+      </div>
+    </div>
+
+
+    <div class="card">
+      <img src="https://images.pexels.com/photos/414029/pexels-photo-414029.jpeg" alt="Full Body Workout">
+      <div class="card-content">
+        <h3>Full Body Workout</h3>
+        <p>HIIT, circuit training, and bodyweight routines for total fitness. Improve flexibility, posture, and burn calories fast.</p>
+        <a href="#" class="btn">View Plan</a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="video-section">
+    <h2 class="section-title">Watch: 15-Minute Fat Burning Routine</h2>
+    <iframe src="https://www.youtube.com/embed/ml6cT4AZdqI" title="Fat Burning Home Workout" allowfullscreen></iframe>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wellnix</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Cedarville+Cursive&family=DynaPuff:wght@400..700&family=Edu+NSW+ACT+Cursive:wght@400..700&family=Edu+NSW+ACT+Hand+Pre:wght@400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <style>
+        header{
+           background: #6441A5;  /* fallback for old browsers */
+           background: -webkit-linear-gradient(to right, #2a0845, #6441A5);  /* Chrome 10-25, Safari 5.1-6 */
+           background: linear-gradient(to right, #2a0845, #6441A5); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+           height: 200px;
+           position: relative;
+        }
+        .logo{
+            width: 220px;
+        }
+        .head{
+            margin-left: 1300px;
+        }
+        .nav{
+        display: flex;
+        gap: 60px;
+        margin-left: 1800px;
+        margin-top: -30px;
+    }
+    h1{
+        font-size: 90px;
+        color: aliceblue;
+        font-family: "Caveat", cursive;
+        font-optical-sizing: auto;
+        font-weight: <weight>;
+        font-style: normal;
+}
+
+    .nav a{
+        color: aliceblue;
+        text-decoration: none;
+    }
+    h3:hover{
+        color: black;
+    }
+    .search{
+        margin-top: -50px;
+        margin-left: 1000px;
+    }
+    input[type="text"] {
+      width: 400px;
+      padding: 10px;
+      border: 2px solid;
+      border-radius: 5%;
+      font-size: 20px;
+      background-color: #f9f9f9;
+      color: #333;
+      box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+      transition: border-color 0.3s, box-shadow 0.3s;
+    }
+    video{
+        width: 100%;
+        object-fit: cover;
+    }
+    .imgs{
+        gap: 50px;
+    }
+    footer{
+        height: 300px;
+        background: #6441A5;  /* fallback for old browsers */
+background: -webkit-linear-gradient(to right, #2a0845, #6441A5);  /* Chrome 10-25, Safari 5.1-6 */
+background: linear-gradient(to right, #2a0845, #6441A5); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+       color: #f9f9f9;
+    }
+    iframe{
+        margin-left: 580px;
+        width: 1400px;
+        height: 800px;
+    }
+    p{
+        font-size: 25px;
+    }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="./images/fitlogo.png" alt="logo" class="logo">
+        <h1 style="margin-left: 210px; margin-top: -150px;">Wellnix</h1>
+        <div class="search"><form action="https://www.google.com/search">
+            <input type="text" name="q" id="search" placeholder="Search">
+            <b style="margin-left: -40px;">&#128269;</b>
+        </div>
+        <div class="nav">
+          <a href="./home.html"><h3>Home</h3></a>
+           <a href="./nutrition.html"><h3>Nutrition</h3></a>
+            <a href="./workout.html"><h3>Workouts</h3></a>
+            <a href="https://www.muscleblaze.com/?utm_source=admitad&utm_medium=affiliate&utm_campaign=mb_admitad_2282402_des&tagtag_uid=de6d21c464cbcfd85ef651417091aa19&gad_source=1&gad_campaignid=22687060512&gbraid=0AAAAAq8qeJiljj69sSCY4DVEuOqd5IFv5&gclid=Cj0KCQjwjdTCBhCLARIsAEu8bpIqlJZzigykZr1ZFnApNoTcVmv9wgn0OHAdPO26ZfH_3BADiDGz0YkaAv0HEALw_wcB"><h3>Products</h3></a>
+
+        </div>
+    </header>
+    <div>
+        <video src="./videos/v1.mp4" autoplay muted loop></video>
+    </div>
+    <b><h2 style="font-size: 70px;">Explore:</h2></b>
+    <div class="imgs">
+    <a href="https://www.healthline.com/health/balanced-diet"><img src="./images/food.jpeg" alt="" style="width: 640px;"></a>
+    <a href="https://www.muscleandstrength.com/workout-routines"><img src="./images/workout.jpeg" alt="" style="width: 600px; margin-left: 20px;"></a>
+    <a href="https://www.amazon.in/s?k=creatine+powder&crid=17S6V4OUKKS29&sprefix=crea%2Caps%2C293&ref=nb_sb_ss_mvt-t11-ranker_1_4"><img src="./images/suppliments.jpeg" alt="" style="width: 500px;margin-left: 100px;"> </a>
+    <a href="https://www.amazon.in/MuscleBlaze-Performance-Certified-Chocolate-servings/dp/B091HTLXL3/ref=sr_1_1_sspa?adgrpid=64417368648&dib=eyJ2IjoiMSJ9.qKD55A6cTQ_Wz7hEtBnzUYqP7ZV4weUmpHecdjrVFLELdsGVd5GAG9KfssX8uBQsN302J6F0QL1Vo5PRkWs6w21vE9kkfXwQZ1o8WWkdJTVRgyC9c04-UpsFIyLE9GV-3TBTL3b5yJeNjEtPHceJrl4pbZiSEh_B5cZDgmObHvw6EKFHTfKebQQy82_teMMgDae1QciqaOS8JVE2gB6HQ2pr7hbW-xn3UC_8uwBz0pxD5GBHJdrHveYWDq1fDuo0y8x5NtvZE46ccYWo47YU-0kEuabHv65vAE0wnpywtxE.VgwRLWYxrxO89ElU67sjowL_lfhf2CQy4FTe_ANhHJg&dib_tag=se&ext_vrnc=hi&hvadid=714861777110&hvdev=c&hvlocphy=9148889&hvnetw=g&hvqmt=e&hvrand=2354911565930779408&hvtargid=kwd-302614865676&hydadcr=2217_2348289&keywords=whey+protein%27&mcid=82d7d248096b3133b5a6a4883ee05665&qid=1750478203&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1"><img src="./images/whey.jpeg" alt="" style="width: 400px; margin-left: 200px;"></a>
+    </div>
+    <hr>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/0A3EgOztptQ?si=iEbPF-Cq4scEUh-R" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <p>Wellnix is a comprehensive, user-centric health and wellness platform designed to empower individuals to take control of their physical, nutritional, and mental well-being. In today’s fast-paced world, maintaining a balanced and healthy lifestyle has become increasingly challenging. With the rise in lifestyle diseases, poor eating habits, and sedentary routines, there's a pressing need for digital solutions that make wellness accessible, engaging, and personal. Wellnix aims to bridge that gap.
+This website is not just another fitness tracker—Wellnix is your personal wellness ecosystem. It brings together curated diet plans, targeted workout routines, mindful living practices, and interactive tracking tools under one beautifully designed and easy-to-navigate interface. Whether you're looking to lose weight, build muscle, improve your mental clarity, or simply adopt healthier habits, Wellnix offers an end-to-end solution tailored to your needs.</p>
+<h3>Purpose & Vision!</h3>
+<p>The core purpose of Wellnix is to make holistic health management intuitive and achievable for everyone, regardless of their age, background, or fitness level. The vision is to inspire a wellness revolution where technology meets personal health, enabling users to:
+
+Eat smarter with personalized nutrition plans.
+
+Move better with structured and goal-oriented workouts.
+
+Live fully with wellness routines that prioritize sleep, mindfulness, and self-care.
+
+Track consistently with visual data insights that reflect progress and motivate improvement.
+
+Wellnix envisions becoming a digital wellness companion that adapts to each user’s unique journey toward a healthier lifestyle.
+
+What Makes Wellnix Different?
+While there are numerous health apps and sites available, Wellnix stands out due to its:
+
+Holistic Approach – Combines nutrition, fitness, and wellness in one platform.
+
+Simplicity and Accessibility – Designed for beginners and pros alike, without overwhelming users with data.
+
+Beautiful Design – Aesthetic, clean, and professional layout that promotes clarity and ease of use.
+
+Customizability – Tailored meal plans, dynamic workout suggestions, and flexible routines based on user input.
+
+Educational Value – Provides science-backed wellness tips and articles that encourage lifestyle learning.
+
+ Key Modules & Features
+ 1. Home Page (Dashboard)
+A welcoming interface with motivational quotes and visuals.
+
+Snapshot of user's current health metrics (calories, steps, water intake).
+
+Quick links to key areas: Meal Plans, Workouts, Blogs, Progress.
+
+ 2. Nutrition & Meal Planning
+Library of meal plans for various goals: Weight Loss, Keto, Muscle Gain, Vegan, Balanced.
+
+Each meal plan includes:
+
+Caloric breakdown
+
+Macronutrient split (Carbs, Protein, Fats)
+
+Daily meal schedules
+
+Substitution options for dietary preferences
+
+Tips for portion control and hydration.
+
+ 3. Workout & Fitness Routines
+Categorized workout programs by difficulty and objective:
+
+Beginner, Intermediate, Advanced
+
+Fat Burn, Core Strength, Muscle Building, Yoga, Flexibility
+
+Each routine includes:
+
+Number of reps/sets
+
+Estimated calories burned
+
+Instructional images or embedded video links (YouTube)
+
+Stretching and recovery sessions post-workout.
+
+ 4. Progress Tracking
+Allows users to log:
+
+Daily weight
+
+Calorie intake
+
+Water consumption
+
+Steps taken
+
+Graphical reports using CSS-styled bars and circular progress indicators.
+
+Weekly and monthly insights to track consistency.
+
+ 5. Wellness & Mental Health
+Blog articles and tips covering:
+
+Mindfulness & meditation
+
+Stress management techniques
+
+Sleep improvement hacks
+
+Self-care routines
+
+Guided breathing exercises and journaling prompts.
+
+ 6. Contact & Subscription
+Interactive contact form for inquiries or health questions.
+
+Newsletter subscription form for weekly wellness tips and exclusive content.
+
+Social media integration (Instagram, YouTube, Facebook, X/Twitter).
+
+ Design Aesthetics & User Experience
+Color Palette: Soft greens, warm whites, and calming blues symbolizing health and harmony.
+
+Typography: Clean sans-serif fonts like Poppins, Roboto, or Lato for a modern look.
+
+UI/UX Design: Minimalist and spacious layout with intuitive navigation, consistent button styles, and responsive grids.
+
+Responsiveness: Fully adaptable design for mobile phones, tablets, and desktop screens using Flexbox/Grid and media queries.
+
+Accessibility: High-contrast texts, alt tags for images, keyboard navigability, and semantic HTML for screen readers.
+
+🛠️ Technologies Used
+Frontend: HTML5, CSS3 (with custom animations, Flexbox/Grid)
+
+Add-ons (Future Scope):
+
+JavaScript for interactive features (e.g., live BMI calculator, dynamic charts)
+
+Firebase or localStorage for user data persistence
+
+Bootstrap/Tailwind for faster styling (optional)
+
+PWA (Progressive Web App) setup for app-like experience
+ 
+ Conclusion
+Wellnix is more than a website—it's a health partner built with care and creativity. It blends wellness education with digital convenience, helping users build habits that last a lifetime. As a project, Wellnix showcases your ability to design a full-fledged, visually pleasing, and purpose-driven website using pure HTML and CSS. It can later be expanded with JavaScript and backend technologies, making it a strong foundation for your future development journey.
+</p>
+    <footer>
+       <p style="margin-left: 1100px;">&copy; 2025 Wellnix,All rights reserved.</p>
+        <footer>
+        <div class="bottom">
+         <u><p style="font-size: 40px;">Contact</p></u>
+         <p>+919944451849</p>
+         <p>wellnix2025@gmail.com</p>
+         <p>Rspuram,Coimbatore-641002</p>
+        </div>
+        <div class="icons">
+            <i style="font-size:24px" class="fa">&#xf16d;</i>
+            <i style="font-size:24px" class="fa">&#xf232;</i>
+            <i style='font-size:24px;'>&#9742;</i>
+    </footer>
+
+    
+</body>
+</html>
